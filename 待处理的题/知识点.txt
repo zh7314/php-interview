@@ -1,0 +1,22 @@
+﻿docker 
+k8s
+VNC
+
+mapreduce 
+
+从零开始学Hadoop——浅析MapReduce
+
+redis集群   redis分布式锁 redis分布式
+
+Supervisor
+
+centos7
+
+算法
+
+rabbitmq
+
+kafka
+
+
+
